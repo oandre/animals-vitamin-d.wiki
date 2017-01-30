@@ -1,0 +1,1 @@
+Vitamina D é um pré-hormônio e trabalha aliado a toda carga genética.
